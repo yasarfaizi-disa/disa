@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ml"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ദാറുൽ ഇഹ്‌സാൻ രജിസ്റ്റർ</title>
+<meta name="theme-color" content="#0f6b4f"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manjari:wght@700&family=Noto+Sans+Malayalam:wght@400;600&display=swap">
+<style>
+/* layout: header, one column of register rows, bottom tabs */
+:root{--bg:#f3f6f4;--card:#fff;--ink:#14241d;--mute:#5a6b63;--line:#d5e0da;--acc:#0f6b4f;--on:#fff;--good:#1c7a3e;--mid:#8a6400;--bad:#b3362b}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1714;--card:#17221d;--ink:#e6efe9;--mute:#9bada4;--line:#2b3a33;--acc:#5cc9a0;--on:#062017;--good:#6fd08c;--mid:#e0b44c;--bad:#ff8a7d;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1714;--card:#17221d;--ink:#e6efe9;--mute:#9bada4;--line:#2b3a33;--acc:#5cc9a0;--on:#062017;--good:#6fd08c;--mid:#e0b44c;--bad:#ff8a7d;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 'Noto Sans Malayalam',sans-serif}
+.wrap{max-width:640px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:16px 96px}
+h1,h2,h3{font-family:Manjari,'Noto Sans Malayalam',sans-serif;margin:0 0 8px;line-height:1.35}
+h1{font-size:24px;color:var(--acc)}h2{font-size:20px}h3{font-size:16px;margin-top:18px}
+input,select,textarea,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-width:0}
+input,select,textarea{width:100%}
+button{cursor:pointer}button.p{background:var(--acc);color:var(--on);border-color:var(--acc);font-weight:600}
+button.on{background:var(--acc);color:var(--on);border-color:var(--acc)}
+button.danger{color:var(--bad)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.grow{flex:1;min-width:0;overflow-wrap:anywhere}
+.item{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+button.item{width:100%;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left}
+.sub{color:var(--mute);font-size:13px}
+.good{color:var(--good)}.mid{color:var(--mid)}.bad{color:var(--bad)}
+.num{font-variant-numeric:tabular-nums;font-weight:600}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:8px 0}
+.stats div{background:var(--card);padding:10px}.stats b{display:block;font-size:18px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px}.chips button{white-space:nowrap;flex:none}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;border:0;border-radius:0;padding:14px 2px;background:none}nav button.on{color:var(--acc);background:none;font-weight:600;box-shadow:inset 0 3px var(--acc)}
+dialog{border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);width:min(92vw,440px);padding:16px}
+dialog::backdrop{background:#0008}
+label{display:block;font-size:13px;color:var(--mute);margin-bottom:10px}label input,label select,label textarea{display:block;margin-top:2px}
+#msg{color:var(--bad);font-size:13px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}.gal figure{margin:0;min-width:0}.gal figure:first-child{grid-column:1/-1}
+.gal button.pic{padding:0;border:0;width:100%;display:block;background:none}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+.full{width:100%;border-radius:8px;margin-bottom:8px}
+.ph{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none}.ph.big{width:96px;height:96px}
+details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointer}details .item{padding:4px 0;font-size:14px}
+body{margin:0}[hidden]{display:none!important}
+#login{text-align:center;padding-top:8px}#login img{width:88px;border-radius:20px}#login input{margin-bottom:8px}#login button{width:100%;margin-bottom:8px}
+.bis{font-size:24px;direction:rtl}
+</style></head><body>
+<div class="wrap">
+  <header id="top" class="row" hidden><h1 class="grow">ദാറുൽ ഇഹ്‌സാൻ • +1</h1><button type="button" id="out">പുറത്തുകടക്കുക</button></header>
+  <section id="login">
+    <p class="bis">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+    <img src="icon-192.png" alt="">
+    <h1>ദാറുൽ ഇഹ്‌സാൻ ആർട്സ് &amp; ശരീഅത്ത് കോളേജ്</h1>
+    <p>പരിയങ്ങാട് • +1 ക്ലാസ്സ്</p>
+    <p class="sub">അറിവും അദബും ഒരുമിച്ച് വളരട്ടെ. ഓരോ വിദ്യാർത്ഥിയുടെയും പഠനവും ആത്മീയ വളർച്ചയും അധ്യാപകനും രക്ഷിതാവും ചേർന്ന് ശ്രദ്ധിക്കാൻ ഒരിടം.</p>
+    <form id="lf"><input id="user" placeholder="ലോഗിൻ ഐഡി" autocomplete="username" autocapitalize="none" required><input id="pass" type="password" placeholder="പാസ്‌വേഡ്" autocomplete="current-password" required><button class="p">പ്രവേശിക്കുക</button></form>
+    <button type="button" id="install" hidden>ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യുക</button>
+  </section>
+  <div id="msg" role="status"></div>
+  <main id="view"></main>
+</div>
+<nav id="nav" hidden></nav>
+<dialog id="dlg"><form id="form" method="dialog"></form></dialog>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="config.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10)};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const S={students:{},att:{},syl:[],gal:{},tab:'home',sid:null,sub:'info',q:'',cls:'',date:today()};
+let db=null,dl=null,ready={students:false,att:false,syl:false};
+const pending={},chain={};
+
+function save(path,data){ // data null = delete
+  const [c,id]=path.split('/');
+  if(c==='config') S.syl=data.items;
+  else {const m=c==='students'?S.students:c==='gallery'?S.gal:S.att; if(data===null) delete m[id]; else m[id]=data;}
+  render();
+  pending[path]=(pending[path]||0)+1;
+  chain[path]=(chain[path]||Promise.resolve()).then(()=>data===null?db.doc(path).delete():db.doc(path).set(data))
+    .catch(()=>{$('#msg').textContent='സേവ് ചെയ്യാൻ കഴിഞ്ഞില്ല. ഇന്റർനെറ്റ് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.'})
+    .finally(()=>pending[path]--);
+}
+const copy=o=>JSON.parse(JSON.stringify(o));
+function edit(id,fn){const s=copy(S.students[id]);fn(s);save('students/'+id,s)}
+
+/* calculations */
+const pct=(a,b)=>b?Math.round(a*100/b):null;
+const markPct=list=>pct(list.reduce((t,x)=>t+x.m,0),list.reduce((t,x)=>t+x.max,0));
+const pct1=(a,b)=>b?Math.round(a*1000/b)/10:null;
+const avgOf=s=>pct1([...(s.terms||[]),...(s.marks||[])].reduce((t,x)=>t+x.m,0),[...(s.terms||[]),...(s.marks||[])].reduce((t,x)=>t+x.max,0));
+const img=(s,c='')=>/^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(s.photo||'')?`<img class="ph ${c}" src="${s.photo}" alt="">`:'';
+const termName=t=>`ക്ലാസ് ${t.std} • ടേം ${t.t}`;
+function termRows(list,del){return (list||[]).map((t,i)=>`<details><summary><span class="num">${esc(termName(t))} — ${esc(t.m)}/${esc(t.max)} (${pct1(t.m,t.max)}%)</span><br><span class="sub">ഹാജർ ${t.days?esc(t.here)+'/'+esc(t.days)+' ('+pct1(t.here,t.days)+'%)':'—'} • റാങ്ക് ${esc(t.rank||'—')}</span></summary>${(t.subs||[]).map(x=>`<div class="item"><span class="grow">${esc(x.n)}</span><span class="num">${x.m===null?'ഹാജരില്ല':esc(x.m)+(x.ce!==undefined?' + CE '+esc(x.ce):'')}</span></div>`).join('')}${t.internal?`<div class="item"><span class="grow">ഇന്റേണൽ</span><span class="num">${esc(t.internal)}</span></div>`:''}${del?btn('delTerm','ഈ ടേം നീക്കുക','danger',i):''}</details>`).join('')}
+const termSum=l=>{const m=l.reduce((a,t)=>a+t.m,0),x=l.reduce((a,t)=>a+t.max,0);return l.length?`<div class="stats" style="grid-template-columns:1fr"><div>ആകെ<b>${m} / ${x} (${pct1(m,x)}%)</b></div></div>`:''};
+function attOf(id){let p=0,a=0,l=0;for(const t of S.students[id]?.terms||[])if(t.days){p+=+t.here;a+=t.days-t.here}for(const d of Object.values(S.att)){const v=d.p?.[id];if(v==='P')p++;else if(v==='A')a++;else if(v==='L')l++}return{p,a,l,n:p+a+l,pct:pct(p+l,p+a+l)}}
+const bal=s=>(s.tx||[]).reduce((t,x)=>t+(x.type==='in'?x.amt:-x.amt),0);
+const HIFZ=['അള്ളുഹാ','അശ്ശർഹ്','അത്തീൻ','അൽ അലഖ്','അൽ ഖദ്ർ','അൽ ബയ്യിന','അസ്സൽസല','അൽ ആദിയാത്ത്','അൽ ഖാരിഅ','അത്തകാസുർ','അൽ അസ്ർ','അൽ ഹുമസ','അൽ ഫീൽ','ഖുറൈശ്','അൽ മാഊൻ','അൽ കൗസർ','അൽ കാഫിറൂൻ','അന്നസ്ർ','അൽ മസദ്','അൽ ഇഖ്‌ലാസ്','അൽ ഫലഖ്','അന്നാസ്','അൽ മുൽക്ക്','അൽ വാഖിഅ','അദ്ദുഖാൻ','യാസീൻ'];
+const hifzMissing=()=>HIFZ.some(n=>!S.syl.some(i=>i.name===n));
+const withHifz=list=>{const by=new Map(list.map(i=>[i.name,i])),sur=i=>i.cat==='സൂറത്ത്';return [...list.filter(i=>i.name==='അൽ ഫാതിഹ'),...HIFZ.map(name=>by.get(name)||{id:uid(),cat:'സൂറത്ത്',name}),...list.filter(i=>sur(i)&&i.name!=='അൽ ഫാതിഹ'&&!HIFZ.includes(i.name)),...list.filter(i=>!sur(i)&&!HIFZ.includes(i.name))]};
+const sylButtons=()=>`<div class="row">${btn('addItem','+ വിഷയം','p')}${hifzMissing()?btn('hifz','ഹിഫ്ള് സൂറത്തുകൾ ചേർക്കുക'):''}${S.syl.length?'':btn('defaults','മാതൃകാ പട്ടിക ചേർക്കുക')}</div>`;
+const spDone=s=>S.syl.filter(i=>s.spirit?.[i.id]?.g).length;
+function level(s,id){const v=[avgOf(s),attOf(id).pct].filter(x=>x!==null);if(!v.length)return['—',''];const a=v.reduce((x,y)=>x+y)/v.length;return a>=75?['മികച്ചത്','good']:a>=50?['ശരാശരി','mid']:['ശ്രദ്ധ വേണം','bad']}
+const shown=()=>Object.entries(S.students).filter(([,s])=>(!S.cls||s.cls===S.cls)&&(s.name+' '+(s.roll||'')).toLowerCase().includes(S.q.toLowerCase())).sort((a,b)=>String(a[1].roll||'').localeCompare(String(b[1].roll||''),undefined,{numeric:true})||a[1].name.localeCompare(b[1].name));
+const classes=()=>[...new Set(Object.values(S.students).map(s=>s.cls).filter(Boolean))].sort();
+const clsSelect=()=>`<select data-ch="cls" aria-label="ക്ലാസ്"><option value="">എല്ലാ ക്ലാസും</option>${classes().map(c=>`<option ${c===S.cls?'selected':''}>${esc(c)}</option>`).join('')}</select>`;
+const btn=(act,label,cls='',arg='')=>`<button type="button" class="${cls}" data-act="${act}" data-arg="${esc(arg)}">${label}</button>`;
+const empty=t=>`<p class="sub">${t}</p>`;
+const GR=['','തുടങ്ങി','ശരാശരി','നല്ലത്','വളരെ നല്ലത്'];
+const TRAITS={adab:'അദബ് / പെരുമാറ്റം',disc:'അച്ചടക്കം',jamaat:'നിസ്കാരം / ജമാഅത്ത്',study:'പഠന താൽപ്പര്യം',clean:'വൃത്തി',lead:'നേതൃഗുണം / സഹകരണം'};
+
+/* views */
+const okImg=v=>/^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(v||'');
+const galHtml=del=>{const l=Object.entries(S.gal).filter(([,g])=>okImg(g.img)).sort((a,b)=>(b[1].at||0)-(a[1].at||0));return l.length?`<div class="gal">${l.map(([id,g])=>`<figure>${btn('zoom',`<img src="${g.img}" alt="കോളേജ് ഫോട്ടോ">`,'pic',id)}${del?btn('delPhoto','നീക്കുക','danger',id):''}</figure>`).join('')}</div>`:empty('ഫോട്ടോകൾ ചേർത്തിട്ടില്ല.')};
+const welcome=`<p dir="rtl" style="text-align:center;font-size:20px">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p><h2>ദാറുൽ ഇഹ്‌സാൻ ആർട്സ് &amp; ശരീഅത്ത് കോളേജ്</h2><p class="sub">പരിയങ്ങാട് • +1 ക്ലാസ്സ്<br>അറിവും അദബും ഒരുമിച്ച് വളരട്ടെ.</p>`;
+async function shrink(file){const b=await createImageBitmap(file);let edge=1000,q=.7,out='';do{const k=Math.min(1,edge/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);c.getContext('2d').drawImage(b,0,0,c.width,c.height);out=c.toDataURL('image/jpeg',q);edge*=.85}while(out.length>200000&&edge>300);return out}
+function listRows(){const r=shown();return r.length?r.map(([id,s])=>{const[t,c]=level(s,id);return `<button class="item" data-act="open" data-arg="${esc(id)}">${img(s)||`<span class="num">${esc(s.roll||'•')}</span>`}<span class="grow">${esc(s.name)}<br><span class="sub">${esc(s.cls||'')}</span></span><span class="${c}">${t}</span></button>`}).join(''):empty(Object.keys(S.students).length?'ആരെയും കണ്ടെത്തിയില്ല.':'ഇതുവരെ കുട്ടികളെ ചേർത്തിട്ടില്ല. "+ കുട്ടി" അമർത്തി തുടങ്ങാം.')}
+const views={
+home:()=>`${welcome}<label class="row"><span class="grow">ഫോട്ടോ ചേർക്കുക (ഒന്നോ അധികമോ)</span><input type="file" accept="image/*" multiple data-ch="photos"></label>${galHtml(true)}`,
+list:()=>`<div class="row">${btn('addStudent','+ കുട്ടി','p')}<div class="grow">${clsSelect()}</div></div><p><input id="q" data-in="q" placeholder="പേര് / റോൾ നമ്പർ തിരയുക" value="${esc(S.q)}"></p><div id="rows">${listRows()}</div>`,
+att:()=>{const d=S.att[S.date]?.p||{};const r=shown();return `<h2>ഹാജർ</h2><div class="row"><div class="grow"><input type="date" id="date" data-ch="date" value="${S.date}"></div><div class="grow">${clsSelect()}</div></div><p>${btn('allP','എല്ലാവരും ഹാജർ','p')}</p>${r.map(([id,s])=>`<div class="item"><span class="grow">${esc(s.roll||'')} ${esc(s.name)}</span>${[['P','ഹാജർ'],['A','ഇല്ല'],['L','വൈകി']].map(([k,t])=>btn('mark',t,d[id]===k?'on':'',id+'|'+k)).join('')}</div>`).join('')||empty('ആദ്യം കുട്ടികളെ ചേർക്കുക.')}`},
+syl:()=>{const cats=[...new Set(S.syl.map(i=>i.cat))];return `<h2>ആത്മീയ സിലബസ്</h2>${sylButtons()}${cats.map(c=>`<h3>${esc(c)}</h3>${S.syl.filter(i=>i.cat===c).map(i=>{const n=Object.values(S.students).filter(s=>s.spirit?.[i.id]?.g).length;return `<div class="item"><span class="grow">${esc(i.name)}<br><span class="sub">${n} കുട്ടികൾ രേഖപ്പെടുത്തി</span></span>${btn('delItem','നീക്കുക','danger',i.id)}</div>`}).join('')}`).join('')||empty('പഠിക്കേണ്ട സൂറത്തുകൾ, ദിക്റുകൾ, ദുആകൾ ഇവിടെ ചേർക്കുക.')}`},
+backup:()=>`<h2>ബാക്കപ്പ്</h2><p class="sub">ആഴ്ചയിലൊരിക്കൽ ബാക്കപ്പ് ഫയൽ എടുത്തു വയ്ക്കുന്നത് നല്ലതാണ്.</p><div class="row">${btn('csv','ചുരുക്ക പട്ടിക (Excel/CSV)','p')+btn('json','മുഴുവൻ ബാക്കപ്പ്')}</div><h3>ബാക്കപ്പ് തിരികെ ചേർക്കുക</h3><input type="file" id="restore" data-ch="restore" accept=".json">`,
+student:()=>{const id=S.sid,s=S.students[id];if(!s){S.tab='list';return views.list()}
+const tabs={info:'വിവരം',marks:'മാർക്ക്',att:'ഹാജർ',spirit:'ആത്മീയം',person:'വ്യക്തിത്വം',acc:'അക്കൗണ്ട്'};
+const a=attOf(id),m=avgOf(s),[lv,lc]=level(s,id);let h='';
+if(S.sub==='info')h=`<div class="stats"><div>നിലവാരം<b class="${lc}">${lv}</b></div><div>ശരാശരി മാർക്ക്<b>${m===null?'—':m+'%'}</b></div><div>ഹാജർ<b>${a.pct===null?'—':a.pct+'%'}</b></div><div>ആത്മീയ പഠനം<b>${spDone(s)} / ${S.syl.length}</b></div><div>ബാലൻസ്<b>₹${bal(s).toLocaleString('en-IN')}</b></div></div><p>ഫോൺ: ${esc(s.phone||'—')}<br>രക്ഷിതാവ്: ${esc(s.guardian||'—')}<br>വിലാസം: ${esc(s.addr||'—')}</p><div class="row">${btn('editStudent','തിരുത്തുക')}${btn('delStudent','കുട്ടിയെ നീക്കുക','danger')}</div><p class="sub">നിലവാരം മാർക്കും ഹാജറും നോക്കി: 75% മുതൽ മികച്ചത്, 50% മുതൽ ശരാശരി.</p>`;
+if(S.sub==='marks'){const ys=[...new Set((s.marks||[]).map(x=>x.y))].sort().reverse();h=`<div class="row">${btn('addTerm','+ ടേം മാർക്ക്','p')}${btn('addMark','+ വിഷയ മാർക്ക്')}</div>`+termSum(s.terms||[])+termRows(s.terms,true)+(ys.map(y=>{const l=s.marks.filter(x=>x.y===y);return `<h3>${esc(y)} — <span class="num">${markPct(l)}%</span></h3>${l.map(x=>`<div class="item"><span class="grow">${esc(x.sub)}<br><span class="sub">${esc(x.exam)}</span></span><span class="num">${x.m}/${x.max}</span>${btn('delMark','×','danger',x.id)}</div>`).join('')}`}).join('')||((s.terms||[]).length?'':empty('മാർക്ക് ചേർത്തിട്ടില്ല.')))}
+if(S.sub==='att'){const d=Object.keys(S.att).filter(k=>S.att[k].p?.[id]).sort().reverse();h=`<div class="stats"><div>ഹാജർ<b>${a.p}</b></div><div>ഇല്ല<b>${a.a}</b></div><div>വൈകി<b>${a.l}</b></div><div>ശതമാനം<b>${a.pct===null?'—':a.pct+'%'}</b></div></div>${(s.terms||[]).filter(t=>t.days).map(t=>`<div class="item"><span class="grow">${esc(termName(t))}</span><span class="num">${esc(t.here)}/${esc(t.days)}</span></div>`).join('')}${d.map(k=>`<div class="item"><span class="grow num">${k.split('-').reverse().join('-')}</span><span class="${{P:'good',A:'bad',L:'mid'}[S.att[k].p[id]]}">${{P:'ഹാജർ',A:'ഇല്ല',L:'വൈകി'}[S.att[k].p[id]]}</span></div>`).join('')||((s.terms||[]).some(t=>t.days)?'':empty('താഴെയുള്ള "ഹാജർ" ടാബിൽ രേഖപ്പെടുത്താം.'))}`}
+if(S.sub==='spirit')h=sylButtons()+(S.syl.map(i=>{const v=s.spirit?.[i.id]||{};return `<div class="item"><span class="grow">${esc(i.name)}<br><span class="sub">${esc(i.cat)}${v.date?' • '+v.date.split('-').reverse().join('-'):''}</span></span><select style="width:135px" data-ch="grade" data-arg="${esc(i.id)}" aria-label="${esc(i.name)}"><option value="0">പഠിച്ചിട്ടില്ല</option>${[1,2,3,4].map(g=>`<option value="${g}" ${v.g===g?'selected':''}>${GR[g]}</option>`).join('')}</select></div>`}).join('')||empty('മുകളിലെ ബട്ടൺ അമർത്തി വിഷയങ്ങൾ ചേർക്കുക.'));
+if(S.sub==='person')h=Object.entries(TRAITS).map(([k,t])=>`<div class="item"><span class="grow">${t}</span>${[1,2,3,4,5].map(n=>btn('rate',n,s.personal?.[k]===n?'on':'',k+'|'+n)).join('')}</div>`).join('')+`<p class="sub">1 = മെച്ചപ്പെടണം, 5 = വളരെ നല്ലത്</p>${btn('addNote','+ കുറിപ്പ്','p')}${(s.notes||[]).slice().reverse().map(n=>`<div class="item"><span class="grow">${esc(n.text)}<br><span class="sub">${esc(n.date)}</span></span>${btn('delNote','×','danger',n.id)}</div>`).join('')}`;
+if(S.sub==='acc')h=`<div class="stats" style="grid-template-columns:1fr"><div>ബാലൻസ്<b class="${bal(s)<0?'bad':''}">₹${bal(s).toLocaleString('en-IN')}</b></div></div><div class="row">${btn('addTx','+ ഇടപാട്','p')}</div>${(s.tx||[]).slice().sort((x,y)=>y.date.localeCompare(x.date)).map(x=>`<div class="item"><span class="grow">${esc(x.note||(x.type==='in'?'നിക്ഷേപം':'ചെലവ്'))}<br><span class="sub">${esc(x.date)}</span></span><span class="num ${x.type==='in'?'good':'bad'}">${x.type==='in'?'+':'−'}₹${x.amt}</span>${btn('delTx','×','danger',x.id)}</div>`).join('')||empty('ഇടപാടുകളില്ല.')}`;
+return `${btn('back','← പട്ടിക')}<div class="row" style="margin-top:10px">${img(s,'big')}<h2 class="grow">${esc(s.name)}</h2></div><p class="sub">${esc(s.cls||'')} ${s.roll?'• റോൾ '+esc(s.roll):''}</p><div class="chips">${Object.entries(tabs).map(([k,t])=>btn('sub',t,S.sub===k?'on':'',k)).join('')}</div>${h}`}
+};
+function render(){
+  const loaded=ready.students&&ready.att&&ready.syl;
+  $('#nav').innerHTML=[['home','ഹോം'],['list','കുട്ടികൾ'],['att','ഹാജർ'],['syl','സിലബസ്'],['backup','ബാക്കപ്പ്']].map(([k,t])=>btn('tab',t,S.tab===k||(k==='list'&&S.tab==='student')?'on':'',k)).join('');
+  if(!teacher)return;
+  if(!loaded){$('#view').innerHTML=empty('ലോഡ് ചെയ്യുന്നു…');return}
+  if(document.activeElement?.id==='q'){$('#rows').innerHTML=listRows();return}
+  $('#view').innerHTML=views[S.tab]();
+  sync();
+}
+
+/* dialog form */
+let onSubmit=null;
+function ask(title,fields,done){
+  $('#form').innerHTML=`<h2>${title}</h2>`+fields.map(([n,l,type='text',val='',req])=>`<label>${l}${Array.isArray(type)?`<select name="${n}">${type.map(([v,t])=>`<option value="${v}">${t}</option>`).join('')}</select>`:`<input name="${n}" type="${type}" value="${esc(val)}" ${req?'required':''} ${type==='number'?'min="0" step="any"':''}>`}</label>`).join('')+`<div class="row"><button class="p" value="ok">സേവ്</button><button type="button" data-act="close">വേണ്ട</button></div>`;
+  onSubmit=done;$('#dlg').showModal();
+}
+$('#form').addEventListener('submit',e=>{e.preventDefault();const v=Object.fromEntries(new FormData(e.target));for(const k in v)v[k]=v[k].trim();$('#dlg').close();onSubmit(v)});
+const studentFields=s=>[['name','പേര്','text',s.name,true],['roll','റോൾ നമ്പർ','text',s.roll],['cls','ക്ലാസ്','text',s.cls??(S.cls||'+1')],['phone','ഫോൺ','tel',s.phone],['guardian','രക്ഷിതാവ്','text',s.guardian],['addr','വിലാസം','text',s.addr],['parent','രക്ഷിതാവിന്റെ ലോഗിൻ ഐഡി (ഉദാ: p01)','text',s.parent]];
+let armed=null;
+function confirmTap(el){if(armed===el.dataset.act+el.dataset.arg){armed=null;return true}armed=el.dataset.act+el.dataset.arg;el.textContent='ഉറപ്പാണോ? വീണ്ടും അമർത്തുക';return false}
+
+const acts={
+tab:a=>{S.tab=a;S.q='';render();scrollTo(0,0)},
+open:a=>{S.sid=a;S.sub='info';S.tab='student';render();scrollTo(0,0)},
+back:()=>acts.tab('list'),
+sub:a=>{S.sub=a;render()},
+close:()=>$('#dlg').close(),
+zoom:a=>{const g=S.gal[a];if(!g||!okImg(g.img))return;$('#form').innerHTML=`<img class="full" src="${g.img}" alt="കോളേജ് ഫോട്ടോ">${btn('close','അടയ്ക്കുക','p')}`;$('#dlg').showModal()},
+delPhoto:(a,el)=>{if(confirmTap(el))save('gallery/'+a,null)},
+addStudent:()=>ask('പുതിയ കുട്ടി',studentFields({}),v=>{if(v.name)save('students/'+uid(),{...v,marks:[],spirit:{},personal:{},notes:[],tx:[]})}),
+editStudent:()=>ask('വിവരം തിരുത്തുക',studentFields(S.students[S.sid]),v=>edit(S.sid,s=>Object.assign(s,v))),
+delStudent:(a,el)=>{if(confirmTap(el)){const id=S.sid;S.tab='list';save('students/'+id,null)}},
+addTerm:()=>ask('ടേം മാർക്ക്',[['std','ക്ലാസ്','text','+1',true],['t','ടേം (1 / 2)','number','',true],['m','കിട്ടിയ മാർക്ക്','number','',true],['max','ആകെ മാർക്ക്','number','',true],['here','ഹാജരായ ദിവസം','number'],['days','ആകെ ദിവസം','number'],['rank','റാങ്ക്','number']],v=>{const t={std:v.std,t:+v.t,m:+v.m,max:+v.max,subs:[]};if(v.days){t.here=+v.here;t.days=+v.days}if(v.rank)t.rank=+v.rank;if(t.max>0&&t.m<=t.max&&!(t.here>t.days))edit(S.sid,s=>(s.terms||=[]).push(t));else alertMsg('സംഖ്യകൾ പരിശോധിക്കുക.')}),
+delTerm:(a,el)=>{if(confirmTap(el))edit(S.sid,s=>s.terms.splice(+a,1))},
+addMark:()=>{const y=new Date().getFullYear();ask('മാർക്ക് ചേർക്കുക',[['y','അധ്യയന വർഷം','text',new Date().getMonth()>4?y+'-'+(y+1-2000):(y-1)+'-'+(y-2000),true],['exam','പരീക്ഷ','text','',true],['sub','വിഷയം','text','',true],['m','കിട്ടിയ മാർക്ക്','number','',true],['max','ആകെ മാർക്ക്','number','100',true]],v=>{if(+v.max>0&&+v.m<=+v.max)edit(S.sid,s=>(s.marks||=[]).push({...v,m:+v.m,max:+v.max,id:uid()}));else alertMsg('കിട്ടിയ മാർക്ക് ആകെ മാർക്കിൽ കൂടരുത്.')})},
+delMark:(a,el)=>{if(confirmTap(el))edit(S.sid,s=>s.marks=s.marks.filter(x=>x.id!==a))},
+addNote:()=>ask('കുറിപ്പ്',[['text','കുറിപ്പ്','text','',true],['date','തീയതി','date',today(),true]],v=>edit(S.sid,s=>(s.notes||=[]).push({...v,id:uid()}))),
+delNote:(a,el)=>{if(confirmTap(el))edit(S.sid,s=>s.notes=s.notes.filter(x=>x.id!==a))},
+rate:a=>{const[k,n]=a.split('|');edit(S.sid,s=>(s.personal||={})[k]=+n)},
+addTx:()=>ask('ഇടപാട്',[['type','തരം',[['in','നിക്ഷേപം (+)'],['out','ചെലവ് (−)']]],['amt','തുക ₹','number','',true],['note','വിവരണം'],['date','തീയതി','date',today(),true]],v=>{if(+v.amt>0)edit(S.sid,s=>(s.tx||=[]).push({...v,amt:+v.amt,id:uid()}))}),
+delTx:(a,el)=>{if(confirmTap(el))edit(S.sid,s=>s.tx=s.tx.filter(x=>x.id!==a))},
+mark:a=>{const[id,k]=a.split('|'),d=copy(S.att[S.date]||{p:{}});if(d.p[id]===k)delete d.p[id];else d.p[id]=k;save('attendance/'+S.date,d)},
+allP:()=>{const d=copy(S.att[S.date]||{p:{}});for(const[id]of shown())d.p[id]||='P';save('attendance/'+S.date,d)},
+addItem:()=>ask('പഠന വിഷയം',[['cat','വിഭാഗം (സൂറത്ത്, ദുആ…)','text','സൂറത്ത്',true],['name','പേര്','text','',true]],v=>save('config/syllabus',{items:[...S.syl,{...v,id:uid()}]})),
+delItem:(a,el)=>{if(confirmTap(el))save('config/syllabus',{items:S.syl.filter(i=>i.id!==a)})},
+hifz:()=>save('config/syllabus',{items:withHifz(S.syl)}),
+defaults:()=>{const list={'സൂറത്ത്':['അൽ ഫാതിഹ','അന്നാസ്','അൽ ഫലഖ്','അൽ ഇഖ്‌ലാസ്','യാസീൻ','അൽ വാഖിഅ','അൽ മുൽക്ക്'],'ദുആ / ദിക്ർ':['അത്തഹിയ്യാത്ത്','ഖുനൂത്ത്','മയ്യിത്ത് നിസ്കാരത്തിലെ ദുആ'],'കർമ്മം':['വുളൂഅ് (പ്രായോഗികം)','നിസ്കാരം (പ്രായോഗികം)']};save('config/syllabus',{items:Object.entries(list).flatMap(([cat,n])=>n.map(name=>({id:uid(),cat,name})))})},
+json:()=>download('register-backup-'+today()+'.json',JSON.stringify({students:S.students,attendance:S.att,syllabus:S.syl,gallery:S.gal})),
+csv:()=>{const q=v=>{let t=String(v??'');if(/^[=+\-@]/.test(t)&&typeof v!=='number')t="'"+t;return '"'+t.replace(/"/g,'""')+'"'};const rows=[['റോൾ','പേര്','ക്ലാസ്','മാർക്ക് %','ഹാജർ %','ആത്മീയ പഠനം','ബാലൻസ്','നിലവാരം'],...shown().map(([id,s])=>[s.roll,s.name,s.cls,avgOf(s)??'',attOf(id).pct??'',spDone(s)+' of '+S.syl.length,bal(s),level(s,id)[0]])];download('register-'+today()+'.csv','\ufeff'+rows.map(r=>r.map(q).join(',')).join('\r\n'))}
+};
+const alertMsg=t=>$('#msg').textContent=t;
+function download(filename,data){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data]));a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+
+document.addEventListener('click',e=>{const el=e.target.closest('[data-act]');if(!el||!db)return;alertMsg('');acts[el.dataset.act](el.dataset.arg,el)});
+document.addEventListener('input',e=>{if(e.target.dataset.in==='q'){S.q=e.target.value;$('#rows').innerHTML=listRows()}});
+document.addEventListener('change',async e=>{const t=e.target,k=t.dataset.ch;if(!k)return;
+  if(k==='photos'){const files=[...t.files];alertMsg('ഫോട്ടോ ചേർക്കുന്നു…');let bad=0;for(const f of files){try{save('gallery/'+uid(),{img:await shrink(f),at:Date.now()})}catch{bad++}}alertMsg(bad?bad+' ഫോട്ടോ ചേർക്കാനായില്ല.':'')}
+  if(k==='cls'){S.cls=t.value;render()}
+  if(k==='date'&&t.value){S.date=t.value;render()}
+  if(k==='grade'){const g=+t.value,i=t.dataset.arg;edit(S.sid,s=>{s.spirit||={};if(g)s.spirit[i]={g,date:today()};else delete s.spirit[i]})}
+  if(k==='restore'&&t.files[0]){try{const b=JSON.parse(await t.files[0].text());const ok=x=>/^[A-Za-z0-9_-]+$/.test(x);
+    for(const[id,s]of Object.entries(b.students))if(ok(id)&&typeof s.name==='string'){for(const x of s.marks||[]){x.m=+x.m;x.max=+x.max}for(const x of s.tx||[]){x.amt=+x.amt;x.date=String(x.date||'')}for(const t of s.terms||[]){t.m=+t.m;t.max=+t.max}save('students/'+id,s)}
+    for(const[id,d]of Object.entries(b.attendance||{}))if(/^\d{4}-\d\d-\d\d$/.test(id))save('attendance/'+id,d);
+    for(const[id,g]of Object.entries(b.gallery||{}))if(ok(id)&&okImg(g.img))save('gallery/'+id,{img:g.img,at:+g.at||0});
+    if(Array.isArray(b.syllabus))save('config/syllabus',{items:b.syllabus});alertMsg('ബാക്കപ്പ് തിരികെ ചേർത്തു.')}catch{alertMsg('ഈ ഫയൽ വായിക്കാൻ കഴിഞ്ഞില്ല.')}}
+});
+
+/* parent copy: only what a parent may see (private notes are left out) */
+const loginId=v=>{v=String(v||'').trim().toLowerCase();return !v||v.includes('@')?v:v+'@dihsan.app'};
+function reportOf(id,s){return{parentEmail:loginId(s.parent),name:s.name,roll:s.roll||'',cls:s.cls||'',level:level(s,id)[0],bal:bal(s),marks:s.marks||[],terms:s.terms||[],photo:s.photo||'',tx:s.tx||[],personal:s.personal||{},
+ spirit:S.syl.map(i=>({name:i.name,g:s.spirit?.[i.id]?.g||0})),att:Object.keys(S.att).filter(d=>S.att[d].p?.[id]).sort().reverse().map(d=>({d,v:S.att[d].p[id]}))}}
+const stable=o=>JSON.stringify(o,(k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.entries(v).sort()):v);
+let reports=null,timer=null,subs=[],teacher=false;
+function sync(){clearTimeout(timer);timer=setTimeout(()=>{if(!teacher||!reports||!(ready.students&&ready.att&&ready.syl))return;
+ const fail=()=>alertMsg('രക്ഷിതാക്കൾക്കുള്ള വിവരം പുതുക്കാനായില്ല.');
+ for(const[id,s]of Object.entries(S.students)){const r=reportOf(id,s);if(stable(r)!==stable(reports[id])){reports[id]=r;db.doc('reports/'+id).set(r).catch(fail)}}
+ for(const id of Object.keys(reports))if(!S.students[id]){delete reports[id];db.doc('reports/'+id).delete().catch(fail)}},800)}
+
+function parentView(list){
+ const day=d=>esc(String(d).split('-').reverse().join('-'));
+ const line=(a,b)=>`<div class="item"><span class="grow">${a}</span><span class="num">${b}</span></div>`;
+ $('#view').innerHTML=welcome+galHtml(false)+list.map(r=>{const T=r.terms||[],C=T.filter(t=>t.days);const n=r.att.length+C.reduce((a,t)=>a+t.days,0),here=r.att.filter(x=>x.v!=='A').length+C.reduce((a,t)=>a+t.here,0);
+ return `<div class="row">${img(r,'big')}<h2 class="grow">${esc(r.name)}</h2></div><p class="sub">${esc(r.cls)} ${r.roll?'• റോൾ '+esc(r.roll):''}</p>
+ <div class="stats"><div>നിലവാരം<b>${esc(r.level)}</b></div><div>ഹാജർ<b>${n?pct(here,n)+'%':'—'}</b></div><div>ഹാജരായ ദിവസം<b>${here} / ${n}</b></div><div>നിലവിലെ ബാലൻസ്<b>₹${Number(r.bal).toLocaleString('en-IN')}</b></div></div>
+ <h3>അക്കൗണ്ട് ഷീറ്റ്</h3>${r.tx.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(x=>line(`${esc(x.note||(x.type==='in'?'നിക്ഷേപം':'ചെലവ്'))}<br><span class="sub">${day(x.date)}</span>`,`${x.type==='in'?'+':'−'}₹${esc(x.amt)}`)).join('')||empty('ഇടപാടുകളില്ല.')}
+ <h3>വ്യക്തി നിലവാരം</h3>${Object.entries(TRAITS).map(([k,t])=>line(t,r.personal[k]?esc(r.personal[k])+' / 5':'—')).join('')}
+ <h3>ആത്മീയ പഠനം</h3>${r.spirit.map(x=>line(esc(x.name),GR[x.g]||'ബാക്കി')).join('')||empty('ചേർത്തിട്ടില്ല.')}
+ <h3>മാർക്ക്</h3>${termSum(T)}${termRows(T)}${r.marks.map(x=>line(`${esc(x.sub)}<br><span class="sub">${esc(x.y)} • ${esc(x.exam)}</span>`,esc(x.m)+'/'+esc(x.max))).join('')||(T.length?'':empty('ചേർത്തിട്ടില്ല.'))}
+ <h3>ഹാജർ പട്ടിക</h3>${r.att.map(x=>line(day(x.d),{P:'ഹാജർ',A:'ഇല്ല',L:'വൈകി'}[x.v])).join('')||empty('രേഖപ്പെടുത്തിയിട്ടില്ല.')}`}).join('')||empty('ഈ ഐഡിയുമായി കുട്ടിയെ ബന്ധിപ്പിച്ചിട്ടില്ല. അധ്യാപകനെ അറിയിക്കുക.');
+}
+
+function start(user){
+ subs.forEach(f=>f());subs=[];clearTimeout(timer);reports=null;
+ Object.assign(S,{students:{},att:{},syl:[],gal:{},tab:'home',sid:null,q:'',cls:''});ready={students:false,att:false,syl:false};
+ $('#login').hidden=!!user;$('#top').hidden=!user;$('#view').innerHTML='';$('#nav').hidden=true;$('#dlg').close();
+ if(!user)return;
+ teacher=user.uid===TEACHER_UID;
+ const fail=()=>alertMsg('ഡാറ്റ വായിക്കാൻ കഴിഞ്ഞില്ല. ഇന്റർനെറ്റും അനുമതിയും പരിശോധിക്കുക.');
+ const M={includeMetadataChanges:true};
+ if(!teacher){let kids=null;const show=()=>{if(kids)parentView(kids)};
+  subs.push(db.collection('reports').where('parentEmail','==',user.email).onSnapshot(q=>{kids=q.docs.map(d=>d.data());show()},fail));
+  subs.push(db.collection('gallery').onSnapshot(q=>{S.gal={};q.docs.forEach(d=>S.gal[d.id]=d.data());show()},fail));return}
+ $('#nav').hidden=false;render();
+ const done=k=>{if(k!=='gal')ready[k]=true;render();sync()};
+ const col=(name,key)=>subs.push(db.collection(name).onSnapshot(M,q=>{const next={};q.docs.forEach(d=>next[d.id]=d.data());for(const p in pending){const[c,id]=p.split('/');if(c===name&&pending[p]){if(S[key][id])next[id]=S[key][id];else delete next[id]}}S[key]=next;if(!q.metadata.fromCache)done(key)},fail));
+ col('students','students');col('attendance','att');col('gallery','gal');
+ subs.push(db.doc('config/syllabus').onSnapshot(M,d=>{if(!pending['config/syllabus'])S.syl=d.data()?.items||[];if(!d.metadata.fromCache)done('syl')},fail));
+ subs.push(db.collection('reports').onSnapshot(M,q=>{if(q.metadata.fromCache)return;reports={};q.docs.forEach(d=>reports[d.id]=d.data());sync()},fail));
+}
+
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+let prompt_=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();prompt_=e;$('#install').hidden=false});
+$('#install').onclick=()=>{prompt_?.prompt();$('#install').hidden=true};
+if(!window.firebase||firebaseConfig.apiKey==='PASTE')alertMsg('സജ്ജീകരണം പൂർത്തിയായിട്ടില്ല. config.js ഫയലും ഇന്റർനെറ്റും പരിശോധിക്കുക.');
+else{
+ firebase.initializeApp(firebaseConfig);db=firebase.firestore();const auth=firebase.auth();
+ $('#lf').onsubmit=async e=>{e.preventDefault();alertMsg('');try{await auth.signInWithEmailAndPassword(loginId($('#user').value),$('#pass').value);$('#pass').value=''}catch{alertMsg('പ്രവേശിക്കാനായില്ല. ഐഡിയും പാസ്‌വേഡും പരിശോധിക്കുക.')}};
+ $('#out').onclick=()=>auth.signOut();
+ auth.onAuthStateChanged(start);
+}
+})();
+</script>
+</body></html>
